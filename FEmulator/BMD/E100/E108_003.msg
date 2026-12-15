@@ -23,7 +23,7 @@
 [s][f 4 10 -1 0 0][vp 8 0 0 0 0 0]What's the point...?[n][f 1 3 -1][w][e]
 
 [msg MSG_006_4_0 [Sojiro]]
-[s][bup 0 1003 604 0 0][f 4 10 -1 0 0][vp 8 0 0 0 0 0]At least you're talking to me...[n][f 1 3 -1][w][e]
+[s][bup 0 103 604 0 0][f 4 10 -1 0 0][vp 8 0 0 0 0 0]At least you're talking to me...[n][f 1 3 -1][w][e]
 
 [msg MSG_006_5_0 [Kasumi]]
 [s][bup 0 12 3 2 0][f 4 10 -1 0 0][vp 8 0 0 0 0 0]Hmm?[n][f 1 3 -1][w][e]
