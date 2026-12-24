@@ -1,0 +1,47 @@
+import("0357.msg");
+
+void BTL_0357_BTLSTART_hook()
+{
+    int bcd1 = 100;
+    int bcd2 = 200;
+    int bcd3 = 101;
+    int msg = MSG_BTLSTART_002;
+
+    int rank = CMM_GET_LV(33);
+    if (rank >= 5)
+    {
+        bcd1 += 50;
+        bcd2 += 50;
+        bcd3 += 50;
+        msg = MSG_BTLSTART_005;
+    }
+
+    int bcd;
+    BTL_LETTERBOX_IN(1);
+    bcd = BTL_CUTSCENE_LOAD(855, bcd1);
+    BTL_CUTSCENE_LOADSYNC(bcd);
+    BTL_CUTSCENE_PLAY(bcd, 1, 10, 2, 594);
+    MSG_WND_DSP();
+    MSG(MSG_BTLSTART_001, 0);
+    MSG_WND_CLS();
+    BTL_CUTSCENE_END(bcd);
+    bcd = BTL_CUTSCENE_LOAD(855, bcd2);
+    BTL_CUTSCENE_LOADSYNC(bcd);
+    BTL_CUTSCENE_PLAY(bcd, 1, 10, 2, 594);
+    MSG_WND_DSP();
+    MSG(MSG_BTLSTART_003, 0);
+    MSG_WND_CLS();
+    MSG_WND_DSP();
+    MSG(MSG_BTLSTART_004, 0);
+    MSG_WND_CLS();
+    BTL_CUTSCENE_END(bcd);
+    bcd = BTL_CUTSCENE_LOAD(855, bcd3);
+    BTL_CUTSCENE_LOADSYNC(bcd);
+    BTL_CUTSCENE_PLAY(bcd, 1, 10, 2, 594);
+    MSG_WND_DSP();
+    MSG(msg, 0);
+    MSG_WND_CLS();
+    BTL_CUTSCENE_END(bcd);
+    BTL_LETTERBOX_OUT(1);
+    return;
+}

@@ -1,0 +1,143 @@
+import("corp022.msg");
+
+void SUB_COOP_TABLE_EVENT_START_hook()
+{
+    int rank;
+    
+    if (sVar3 == 1)
+    {
+        rank = CMM_GET_LV(sVar0);
+    }
+    else 
+    {
+        rank = 0;
+    }
+
+    SUB_COOP_EVT_SET();
+    Fld_FadeOut_CallEvent();
+    CMM_EXEC_EVENT();
+    
+    if (rank == 9) // everything indicates the below runs after rank 9 rather than before it but then shouldnt this var equal 8?? is it somehow updated by CMM_EXEC_EVENT??
+    {
+        
+        if ((BIT_CHK(3817) == 1) && (BIT_CHK(3816) == 0))
+        {
+            BIT_ON(3816);
+            TROPHY_REQUEST(117, 0);
+        }
+        else if (sVar0 == 33)
+        {
+            CMM_FRIEND(sVar0);
+        }
+    }
+    if (rank == 10) { CALL_EVENT(722, 200); }
+
+    SUB_COOP_RANKUP_AFTER_YOSHIZAWA();
+    SUB_COOP_EVT_RESET();
+    
+    if ((CMM_GET_LV(33) == 10) || (CMM_GET_LV(34) == 10))
+    {
+        SUB_COOP_EVT_5R_SETTING();
+    }
+
+    return;
+}
+
+void SUB_CORP_MSG_YOSIZAWA_SMR_hook()
+{
+    int rank;
+    rank = CMM_GET_LV(sVar0);
+    
+    if (CMM_CHK_LVUP(sVar0) == 1)
+    {
+        
+        if (rank == 1)
+        {
+            MSG_WND_DSP();
+            MSG(MSG_YOSIZAWA_COOP_R01_00, 0);
+            MSG_WND_CLS();
+        }
+        else if (rank == 2)
+        {
+            MSG_WND_DSP();
+            MSG(MSG_YOSIZAWA_COOP_R02_00, 0);
+            MSG_WND_CLS();
+        }
+        else if (rank == 3)
+        {
+            MSG_WND_DSP();
+            MSG(MSG_YOSIZAWA_COOP_R03_00, 0);
+            MSG_WND_CLS();
+        }
+        else if (rank == 4)
+        {
+            MSG_WND_DSP();
+            MSG(MSG_YOSIZAWA_COOP_R04_00, 0);
+            MSG_WND_CLS();
+        }
+        else if (rank == 5)
+        {
+            MSG_WND_DSP();
+            MSG(MSG_YOSIZAWA_COOP_R06_00, 0);
+            MSG_WND_CLS();
+        }
+        else if (rank == 6)
+        {
+            MSG_WND_DSP();
+            MSG(MSG_YOSIZAWA_COOP_R07_00, 0);
+            MSG(MSG_YOSIZAWA_COOP_R07_01, 0);
+            MSG_WND_CLS();
+        }
+        else if (rank == 7)
+        {
+            MSG_WND_DSP();
+            MSG(MSG_YOSIZAWA_COOP_R08_00, 0);
+            MSG_WND_CLS();
+        }
+        else if (rank == 8)
+        {
+            MSG_WND_DSP();
+            MSG(MSG_YOSIZAWA_COOP_R09_00, 0);
+            MSG_WND_CLS();
+        }
+        else 
+        {
+            MSG_WND_DSP();
+            MSG(MSG_YOSIZAWA_COOP_R10_01, 0);
+            MSG(MSG_C22_COOP_10_00_REV);
+            MSG_WND_CLS();
+        }
+
+    }
+    else if (rank != 10)
+    {
+        
+        if (BIT_CHK(5248) == 1)
+        {
+            MSG_WND_DSP();
+            MSG(MSG_YOSIZAWA_COOP_C00_00_2, 0);
+            MSG_WND_CLS();
+        }
+        else 
+        {
+            MSG_WND_DSP();
+            MSG(MSG_YOSIZAWA_COOP_C00_00, 0);
+            MSG_WND_CLS();
+        }
+
+    }
+    else if (sVar0 == 34)
+    {
+        MSG_WND_DSP();
+        MSG(MSG_YOSIZAWA_COOP_C10_01_2, 0);
+        MSG_WND_CLS();
+    }
+    else 
+    {
+        MSG_WND_DSP();
+        MSG(MSG_YOSIZAWA_COOP_C10_00, 0);
+        MSG_WND_CLS();
+    }
+
+    return;
+}

@@ -1,0 +1,63 @@
+
+// 
+// FlowScript decompiled using Atlus Script Tools by TGE (2017-2021)
+// In the unfortunate case of any bugs, please report them back to me.
+// 
+
+
+// 
+// Imports
+// 
+
+import( "E223_001.msg" );
+
+// 
+// Procedure declarations
+// 
+
+// Procedure Index: 0
+void e223_001_00_init()
+{
+}
+
+
+// Procedure Index: 1
+void e223_001_TIMEWARP()
+{
+    CMM_TIMEWARP();
+}
+
+
+// Procedure Index: 2
+void e223_001_COOP_OPEN()
+{
+    CMM_RANKUP( 9, 0, 0 );
+    CMM_OPEN( 9 );
+}
+
+
+// Procedure Index: 3
+void e223_001_INTERROGATION()
+{
+    CMM_INTERROGATION_IN();
+}
+
+
+// Procedure Index: 4
+void e223_001_DATE_DISP()
+{
+    DATE_DISP( 1 );
+}
+
+
+// Procedure Index: 5
+void PARA_ROOP_SELECT_hook()
+{
+}
+
+
+// Procedure Index: 6
+void e223_001_PARAUP()
+{
+}
+

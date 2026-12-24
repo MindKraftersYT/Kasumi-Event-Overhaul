@@ -1,0 +1,33 @@
+void e511_553_00_init_index_0()
+{
+}
+
+void Vanadis_index_1()
+{
+	PERSONA_EVOLUTION(10);
+    BIT_ON(153);
+    SKILL_ADD_CMM(33, 0);
+    BIT_OFF(153);
+}
+
+void GetRank_index_2()
+{
+    if (CMM_GET_LV(33) >= 5) { EVT_SET_LOCAL_DATA(0, 1); }
+    else { EVT_SET_LOCAL_DATA(0, 0); }
+    // Debug();
+}
+
+void Debug()
+{
+    int rank = CMM_GET_LV(33);
+    PUT(rank);
+
+    // SET_COUNT(0x69, rank);
+    // PUT(GET_COUNT(0x69));
+
+    // EVT_SET_LOCAL_DATA(0, rank);
+    PUT(EVT_GET_LOCAL_DATA(0));
+
+    // EVT_SET_LOCAL_COUNT(0, rank);
+    PUT(EVT_GET_LOCAL_COUNT(0));
+}

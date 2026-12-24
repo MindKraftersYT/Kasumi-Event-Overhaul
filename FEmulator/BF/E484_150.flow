@@ -1,0 +1,56 @@
+
+// 
+// FlowScript decompiled using Atlus Script Tools by TGE (2017-2021)
+// In the unfortunate case of any bugs, please report them back to me.
+// 
+
+
+// 
+// Imports
+// 
+
+import( "E484_150.msg" );
+
+// 
+// Procedure declarations
+// 
+
+// Procedure Index: 0
+void e484_150_init()
+{
+}
+
+
+// Procedure Index: 1
+void e484_150_01_chat351()
+{
+    CALL_CHAT_DIRECT( 351 );
+}
+
+
+// Procedure Index: 2
+void e484_150_02_chat053()
+{
+    CALL_CHAT_DIRECT( 53 );
+    // bit id (536870912) + (1800) = 7944
+    
+    if ( BIT_CHK( ( 0x20000000 + 1800 ) ) == 0 )
+    {
+        NPC_BIT_ON( 136 );
+        NPC_BIT_ON( 137 );
+        NPC_BIT_ON( 36 );
+        NPC_BIT_ON( 56 );
+        NPC_BIT_ON( 57 );
+        NPC_BIT_ON( 0x80 );
+        NPC_BIT_ON( 129 );
+        NPC_BIT_ON( 131 );
+    }
+
+}
+
+
+// Procedure Index: 3
+void e484_150_03_reserve()
+{
+}
+

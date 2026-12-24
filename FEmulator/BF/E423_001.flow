@@ -1,0 +1,73 @@
+
+// 
+// FlowScript decompiled using Atlus Script Tools by TGE (2017-2021)
+// In the unfortunate case of any bugs, please report them back to me.
+// 
+
+
+// 
+// Imports
+// 
+
+import( "E423_001.msg" );
+
+// 
+// Procedure declarations
+// 
+
+// Procedure Index: 0
+void e423_001_00_init()
+{
+}
+
+
+// Procedure Index: 1
+void e423_001_01_chk_rank()
+{
+    
+    if ( CMM_GET_LV( 9 ) == 9 )
+    {
+        EVT_SET_LOCAL_DATA( 47, 1 );
+    }
+    else 
+    {
+        EVT_SET_LOCAL_DATA( 47, 0 );
+    }
+
+}
+
+
+// Procedure Index: 2
+void e423_001_02_DAY_OFF()
+{
+    // bit id (1342177280) + (255) = 12543
+    BIT_ON( ( 1342177280 + 255 ) );
+    DATE_DISP( 0 );
+}
+
+
+// Procedure Index: 3
+void e423_001_03_DAY_ON()
+{
+    // bit id (1342177280) + (255) = 12543
+    BIT_OFF( ( 1342177280 + 255 ) );
+    DATE_DISP( 1 );
+}
+
+
+// Procedure Index: 4
+void e423_001_04_rank_up()
+{
+    // bit id (1073741824) + (216) = 11992
+    
+    if ( CMM_GET_LV( 9 ) == 9 )
+    {
+        CMM_RANKUP( 9, 10, 0 );
+        CMM_SET_LV( 9, 10 );
+        TROPHY_REQUEST( 118, 0 );
+        AWARD_REQUEST( 25, 9 );
+        BIT_ON( ( 0x40000000 + 216 ) );
+    }
+
+}
+

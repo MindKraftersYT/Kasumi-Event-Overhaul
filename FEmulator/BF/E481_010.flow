@@ -1,0 +1,50 @@
+
+// 
+// FlowScript decompiled using Atlus Script Tools by TGE (2017-2021)
+// In the unfortunate case of any bugs, please report them back to me.
+// 
+
+
+// 
+// Imports
+// 
+
+import( "E481_010.msg" );
+
+// 
+// Procedure declarations
+// 
+
+// Procedure Index: 0
+void E481_010_00_init()
+{
+}
+
+
+// Procedure Index: 1
+void E481_010_01_end_spot()
+{
+    // bit id (536870912) + (4005) = 10149
+    // bit id (268435456) + (982) = 4054
+    // bit id (268435456) + (982) = 4054
+    // bit id (536870912) + (4005) = 10149
+    
+    if ( BIT_CHK( ( 0x20000000 + 4005 ) ) == 0 )
+    {
+        FLD_SHOW_NEW_SPOT_SYNC_MODE( 17 );
+        MSG_WND_DSP();
+        MSG_PERFORMANCE( MSG_SPOT_OPEN_INOKASHIRA );
+        MSG_WND_CLS();
+        
+        if ( BIT_CHK( ( 0x10000000 + 982 ) ) == 0 )
+        {
+            CALL_TUTORIAL( 2, 0x10 );
+            BIT_ON( ( 0x10000000 + 982 ) );
+        }
+
+        FLD_SHOW_NEW_SPOT_SYNC_EXIT();
+        BIT_ON( ( 0x20000000 + 4005 ) );
+    }
+
+}
+

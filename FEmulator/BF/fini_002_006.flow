@@ -1,0 +1,180 @@
+void MAIN_CHAT_SELECT_HOKAGO_hook()
+{
+    sub_InitChatCount();
+    
+    if (CHK_DAYS_STARTEND(4, 9, 5, (2 - 1)) == 1)
+    {
+        
+        if ((CHK_DAYS(4, 19) == 1) && (CHAT_CHECK_ARRIVAL(486) == 0))
+        {
+            SET_COUNT(94, 486);
+            CALL_CHAT_ARRIVAL(486);
+        }
+
+        
+        if (((CHK_DAYS(4, 24) == 1) && (CHAT_CHECK_ARRIVAL(1) == 0)) && (BIT_CHK(6393) == 0))
+        {
+            SET_COUNT(94, 1);
+            CALL_CHAT_ARRIVAL(1);
+        }
+
+        
+        if ((((CHK_DAYS(4, 30) == 1) && (CHAT_CHECK_ARRIVAL(18) == 0)) && (BIT_CHK(6353) == 1)) && (BIT_CHK(6393) == 0))
+        {
+            SET_COUNT(94, 18);
+            CALL_CHAT_ARRIVAL(18);
+        }
+
+        
+        if ((((BIT_CHK(6344) == 1) && (CHAT_CHECK_ARRIVAL(83) == 0)) && (GET_COUNT(0x40) == 1)) && (((CHK_DAYS(4, 24) == 1) || (CHK_DAYS(4, 29) == 1)) || (CHK_DAYS(5, 1) == 1)))
+        {
+            SET_COUNT(94, 83);
+            CALL_CHAT_ARRIVAL(83);
+        }
+        else if (((BIT_CHK(6344) == 1) && (CHAT_CHECK_ARRIVAL(126) == 0)) && (GET_COUNT(0x40) >= 1))
+        {
+            SET_COUNT(94, 126);
+            CALL_CHAT_ARRIVAL(126);
+        }
+
+    }
+    else if (CHK_DAYS_STARTEND(5, 2, 6, (5 - 1)) == 1)
+    {
+        
+        if ((CHK_DAYS(5, 9) == 1) && (CHAT_CHECK_ARRIVAL(223) == 0))
+        {
+            SET_COUNT(94, 223);
+            CALL_CHAT_ARRIVAL(223);
+        }
+
+    }
+    else if (CHK_DAYS_STARTEND(6, 5, 7, (9 - 1)) == 1)
+    {
+        
+        if ((BIT_CHK(7144) == 1) && (CHAT_CHECK_ARRIVAL(176) == 0))
+        {
+            SET_COUNT(94, 176);
+            CALL_CHAT_ARRIVAL(176);
+        }
+
+        
+        if ((CHK_DAYS(6, 7) == 1) && (CHAT_CHECK_ARRIVAL(253) == 0))
+        {
+            SET_COUNT(94, 253);
+            CALL_CHAT_ARRIVAL(253);
+        }
+
+        
+        if ((CHK_DAYS(6, 12) == 1) && (CHAT_CHECK_ARRIVAL(254) == 0))
+        {
+            SET_COUNT(94, 254);
+            CALL_CHAT_ARRIVAL(254);
+        }
+
+        
+        if ((CHK_DAYS(6, 18) == 1) && (CHAT_CHECK_ARRIVAL(255) == 0))
+        {
+            SET_COUNT(94, 255);
+            CALL_CHAT_ARRIVAL(255);
+        }
+
+    }
+    else if (CHK_DAYS_STARTEND(7, 9, 8, (21 - 1)) == 1)
+    {
+        
+        if ((((CHK_DAYS(7, 11) == 1) && (CMM_EXIST(3) == 0)) && (CHAT_CHECK_ARRIVAL(176) == 0)) && (CHAT_CHECK_ARRIVAL(81) == 0))
+        {
+            SET_COUNT(94, 81);
+            CALL_CHAT_ARRIVAL(81);
+        }
+
+    }
+    else if (CHK_DAYS_STARTEND(8, 21, 10, (11 - 1)) == 1)
+    {
+        
+        if ((CHK_DAYS(8, 26) == 1) && (CHAT_CHECK_ARRIVAL(75) == 0))
+        {
+            SET_COUNT(94, 75);
+            CALL_CHAT_ARRIVAL(75);
+        }
+
+        
+        if ((CHK_DAYS(9, 2) == 1) && (CHAT_CHECK_ARRIVAL(349) == 0))
+        {
+            SET_COUNT(94, 349);
+            CALL_CHAT_ARRIVAL(349);
+        }
+
+    }
+    else if (CHK_DAYS_STARTEND(10, 11, 11, (22 - 1)) == 1)
+    {
+        
+        if ((CHK_DAYS(10, 14) == 1) && (CHAT_CHECK_ARRIVAL(243) == 0))
+        {
+            SET_COUNT(94, 243);
+            CALL_CHAT_ARRIVAL(243);
+        }
+
+    }
+    else if (CHK_DAYS_STARTEND(11, 22, 12, (18 - 1)) == 1)
+    {
+        
+        if ((CHK_DAYS(11, 25) == 1) && (CHAT_CHECK_ARRIVAL(141) == 0))
+        {
+            SET_COUNT(94, 141);
+            CALL_CHAT_ARRIVAL(141);
+        }
+
+        
+        if (BIT_CHK(8844) == 0)
+        {
+            
+            if (((CHK_DAYS(11, 29) == 1) && (CHAT_CHECK_ARRIVAL(143) == 0)) && (BIT_CHK(8847) == 0))
+            {
+                SET_COUNT(94, 143);
+                CALL_CHAT_ARRIVAL(143);
+            }
+            else if ((CHK_DAYS(12, 4) == 1) && (CHAT_CHECK_ARRIVAL(144) == 0))
+            {
+                SET_COUNT(94, 144);
+                CALL_CHAT_ARRIVAL(144);
+            }
+            else if ((CHK_DAYS(12, 8) == 1) && (CHAT_CHECK_ARRIVAL(145) == 0))
+            {
+                SET_COUNT(94, 145);
+                CALL_CHAT_ARRIVAL(145);
+            }
+            else if ((CHK_DAYS(12, 12) == 1) && (CHAT_CHECK_ARRIVAL(146) == 0))
+            {
+                SET_COUNT(94, 146);
+                CALL_CHAT_ARRIVAL(146);
+            }
+
+        }
+
+    }
+
+    
+    if (CMM_EXIST(8) == 1)
+    {
+        
+        if ((CMM_GET_LV(8) == 6) && (CMM_CHK_LVUP(8) == 1))
+        {
+            
+            if (((BIT_CHK(3623) == 1) && (BIT_CHK(3703) == 0)) && (BIT_CHK(3893) == 0))
+            {
+                
+                if (GET_COUNT(94) <= 0)
+                {
+                    CALL_CHAT_ARRIVAL(480);
+                    SET_COUNT(94, 480);
+                    BIT_ON(3893);
+                }
+
+            }
+
+        }
+
+    }
+
+}

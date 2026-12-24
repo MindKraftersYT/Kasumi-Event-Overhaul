@@ -1,0 +1,28 @@
+
+// 
+// FlowScript decompiled using Atlus Script Tools by TGE (2017-2021)
+// In the unfortunate case of any bugs, please report them back to me.
+// 
+
+
+// 
+// Imports
+// 
+
+import( "E372_001.msg" );
+
+// 
+// Procedure declarations
+// 
+
+// Procedure Index: 0
+void e372_001_00_init()
+{
+}
+
+
+// Procedure Index: 1
+void e372_001_01_rank_up()
+{
+}
+

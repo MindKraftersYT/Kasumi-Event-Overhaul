@@ -1,0 +1,186 @@
+import("sumiChatHook.msg");
+
+void CHAT_MAIN_hook()
+{
+    int var0;
+    int var1;
+    int var4;
+    int var3;
+    var0 = CHAT_GET_ARRIVAL_MONTH(-1);
+    var1 = CHAT_GET_ARRIVAL_DAY(-1);
+    var4 = 33;
+    MSG(MSG_000_0_0, 0);
+    MSG(MSG_001_0_0, 0);
+    MSG(MSG_002_0_0, 0);
+    MSG(MSG_003_0_0, 0);
+    MSG(MSG_004_0_0, 0);
+    
+    if (CHAT_CHECK_READ(-1) == 1)
+    {
+        
+        if (CHAT_CHECK_SWITCH(-1) == 1)
+        {
+            CHAT_SEL_LINE(4, 0);
+            MSG(CHAT_REACTION_01, 0);
+            MSG(CHAT_REACTION_02, 0);
+            MSG(CHAT_REACTION_03, 0);
+            MSG(CHAT_REACTION_04, 0);
+        }
+
+        CHAT_WND_DSP();
+        CHAT_WAIT_PAD();
+    }
+
+    
+    if ((GET_DAY() == var1) && (GET_MONTH() == var0))
+    {
+        
+        if ((GET_TIME() == 4) || (GET_TIME() == 3))
+        {
+            CMM_VSET_COMMUNITY(var4);
+            
+            if (CMM_CHK_ARCANA_PSSTOCKLV(var4) != 0)
+            {
+                COOP_DOUZOKUSEI_MSG();
+            }
+
+            _13:
+            
+            if (1)
+            {
+                COOP_RANKUP_MSG();
+                MSG_WND_DSP();
+                MSG(MSG_MORUGANA_PLAY_CHECK, 0);
+                SEL_DEFKEY(14, 2);
+                var3 = SEL(SEL_COOP_PLAY_CHECK);
+                MSG_WND_CLS();
+                
+                if (var3 == 0)
+                {
+                    CHAT_SET_SEL(-1, 0, 0);
+                    CHAT_SEL_LINE(4, 0);
+                    MSG(CHAT_REACTION_01, 0);
+                    MSG(CHAT_REACTION_02, 0);
+                    MSG(CHAT_REACTION_03, 0);
+                    MSG(CHAT_REACTION_04, 0);
+                    CHAT_SET_SWITCH(-1, 1);
+                    CHAT_WND_CLS();
+                    CHAT_SET_HOLD(-1, 0);
+                    BIT_ON(4863);
+                    return;
+                }
+                else if (var3 == 1)
+                {
+                    CALL_CONF_COOPERATION(var4, CMM_GET_LV(var4));
+                }
+                else if (var3 == 2)
+                {
+                    CHAT_WND_CLS();
+                    CHAT_SET_HOLD(-1, 1);
+                    return;
+                }
+
+                goto _13;
+            }
+
+        }
+        else if (GET_TIME() == 0)
+        {
+            CHAT_SET_HOLD(-1, 1);
+            Holiday_ChatNotSend();
+        }
+
+    }
+
+    CHAT_WND_CLS();
+    return;
+}
+
+void YOSIZAWA_EVENT_FROM_CHAT_hook()
+{
+    int eventMinor;
+    int cmmId;
+    int rank;
+    int rankAgain;
+    eventMinor = 300;
+    cmmId = 33;
+    
+    if (CMM_EXIST(34) == 1)
+    {
+        cmmId = 34;
+    }
+
+    rank = CMM_GET_LV(cmmId);
+    CHAT_RESERVE_END();
+    CMM_SETUP_EVENT(0, cmmId);
+    CMM_LVUP(cmmId);
+    rankAgain = CMM_GET_LV(cmmId);
+    BIT_OFF(4086);
+    BIT_ON(4405);
+    
+    if (BIT_CHK(3816))
+    {
+        BIT_ON(1288);
+    }
+
+    
+    if (BIT_CHK(5248) == 1)
+    {
+        NET_SET_AFTER_SCHOOL_ACTION(95);
+    }
+    else 
+    {
+        NET_SET_AFTER_SCHOOL_ACTION(94);
+    }
+
+    HERO_CHAT_CLOSE();
+    Fld_FadeOut_CallEvent();
+    CMM_EXEC_EVENT();
+    
+    if (rankAgain == 9)
+    {
+        
+        if ((BIT_CHK(3817) == 1) && (BIT_CHK(3816) == 0))
+        {
+            BIT_ON(3816);
+            TROPHY_REQUEST(117, 0);
+        }
+        else if (cmmId == 33)
+        {
+            CMM_FRIEND(cmmId);
+        }
+
+    }
+    else if (rankAgain == 10)
+    {
+        
+        if (BIT_CHK(164) == 1)
+        {
+            SET_COUNT(368, 4);
+        }
+        CALL_EVENT(722, 200);
+    }
+
+    
+    if (CMM_CHK_RANKUP_EVENT_NEXT(23, rank) == 1)
+    {
+        
+        if (CMM_CHK_INSERT_EVENT_RUBURAN(23, rank) == 1)
+        {
+            eventMinor = 310;
+        }
+
+        CALL_EVENT(700, eventMinor);
+    }
+
+    
+    if (rankAgain == 10)
+    {
+        BIT_OFF(5252);
+    }
+
+    BIT_OFF(4896);
+    BIT_OFF(1288);
+    CALL_CALENDAR();
+    BIT_OFF(4863);
+}

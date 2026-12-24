@@ -1,0 +1,123 @@
+
+// 
+// FlowScript decompiled using Atlus Script Tools by TGE (2017-2021)
+// In the unfortunate case of any bugs, please report them back to me.
+// 
+
+
+// 
+// Imports
+// 
+
+import( "E726_042.msg" );
+
+// 
+// Procedure declarations
+// 
+
+// Procedure Index: 0
+void e726_042_00_init()
+{
+    // bit id (268435456) + (753) = 3825
+    // bit id (268435456) + (754) = 3826
+    // bit id (268435456) + (755) = 3827
+    // bit id (268435456) + (756) = 3828
+    // bit id (268435456) + (757) = 3829
+    // bit id (268435456) + (758) = 3830
+    // bit id (268435456) + (753) = 3825
+    // bit id (268435456) + (756) = 3828
+    // bit id (268435456) + (754) = 3826
+    // bit id (268435456) + (755) = 3827
+    // bit id (268435456) + (757) = 3829
+    
+    if ( GET_DAYOFWEEK() == 1 )
+    {
+        BIT_ON( ( 0x10000000 + 753 ) );
+    }
+    else if ( GET_DAYOFWEEK() == 2 )
+    {
+        BIT_ON( ( 0x10000000 + 754 ) );
+    }
+    else if ( GET_DAYOFWEEK() == 3 )
+    {
+        BIT_ON( ( 0x10000000 + 755 ) );
+    }
+    else if ( GET_DAYOFWEEK() == 4 )
+    {
+        BIT_ON( ( 0x10000000 + 756 ) );
+    }
+    else if ( GET_DAYOFWEEK() == 5 )
+    {
+        BIT_ON( ( 0x10000000 + 757 ) );
+    }
+    else if ( GET_DAYOFWEEK() == 6 )
+    {
+        BIT_ON( ( 0x10000000 + 758 ) );
+        
+        if ( ( ( ( ( ( ( GET_DAY() == 4 ) || ( GET_DAY() == 8 ) ) || ( GET_DAY() == 12 ) ) || ( GET_DAY() == 0x10 ) ) || ( GET_DAY() == 20 ) ) || ( GET_DAY() == 24 ) ) || ( GET_DAY() == 28 ) )
+        {
+            BIT_ON( ( 0x10000000 + 753 ) );
+        }
+        else if ( ( ( ( ( ( ( GET_DAY() == 6 ) || ( GET_DAY() == 10 ) ) || ( GET_DAY() == 14 ) ) || ( GET_DAY() == 18 ) ) || ( GET_DAY() == 22 ) ) || ( GET_DAY() == 26 ) ) || ( GET_DAY() == 30 ) )
+        {
+            BIT_ON( ( 0x10000000 + 756 ) );
+        }
+        else if ( ( ( GET_DAY() == 9 ) || ( GET_DAY() == 21 ) ) || ( GET_DAY() == 27 ) )
+        {
+            BIT_ON( ( 0x10000000 + 754 ) );
+        }
+        else if ( ( ( GET_DAY() == 1 ) || ( GET_DAY() == 15 ) ) || ( GET_DAY() == 25 ) )
+        {
+            BIT_ON( ( 0x10000000 + 755 ) );
+        }
+        else if ( ( ( ( ( ( ( ( ( ( ( GET_DAY() == 2 ) || ( GET_DAY() == 3 ) ) || ( GET_DAY() == 5 ) ) || ( GET_DAY() == 7 ) ) || ( GET_DAY() == 11 ) ) || ( GET_DAY() == 13 ) ) || ( GET_DAY() == 17 ) ) || ( GET_DAY() == 19 ) ) || ( GET_DAY() == 23 ) ) || ( GET_DAY() == 29 ) ) || ( GET_DAY() == 31 ) )
+        {
+            BIT_ON( ( 0x10000000 + 757 ) );
+        }
+
+    }
+
+    // bit id (268435456) + (753) = 3825
+    // bit id (268435456) + (754) = 3826
+    // bit id (268435456) + (755) = 3827
+    // bit id (268435456) + (756) = 3828
+    // bit id (268435456) + (757) = 3829
+    // bit id (268435456) + (758) = 3830
+    // bit id (268435456) + (759) = 3831
+    // bit id (268435456) + (752) = 3824
+    
+    if ( ( ( GET_DAYOFWEEK() == 0 ) || ( ( ( GET_DAY() == 7 ) || ( GET_DAY() == 17 ) ) || ( GET_DAY() == 27 ) ) ) || ( ( ( ( ( ( ( ( ( ( ( ( ( ( CHK_DAYS( 3, 20 ) || CHK_DAYS( 4, 29 ) ) || CHK_DAYS( 5, 3 ) ) || CHK_DAYS( 5, 4 ) ) || CHK_DAYS( 5, 5 ) ) || CHK_DAYS( 7, 18 ) ) || CHK_DAYS( 8, 11 ) ) || CHK_DAYS( 9, 19 ) ) || CHK_DAYS( 9, 22 ) ) || CHK_DAYS( 10, 10 ) ) || CHK_DAYS( 11, 3 ) ) || CHK_DAYS( 12, 23 ) ) || CHK_DAYS( 1, 1 ) ) || CHK_DAYS( 1, 11 ) ) || CHK_DAYS( 2, 11 ) ) )
+    {
+        BIT_OFF( ( 0x10000000 + 753 ) );
+        BIT_OFF( ( 0x10000000 + 754 ) );
+        BIT_OFF( ( 0x10000000 + 755 ) );
+        BIT_OFF( ( 0x10000000 + 756 ) );
+        BIT_OFF( ( 0x10000000 + 757 ) );
+        BIT_OFF( ( 0x10000000 + 758 ) );
+        BIT_ON( ( 0x10000000 + 759 ) );
+        BIT_ON( ( 0x10000000 + 752 ) );
+    }
+
+}
+
+
+// Procedure Index: 1
+void e726_042_01()
+{
+    // bit id (0) + (743) = 743
+    // bit id (0) + (743) = 743
+    
+    if ( BIT_CHK( ( 0 + 743 ) ) == 0 )
+    {
+        BIT_ON( ( 0 + 743 ) );
+        MSG_SYSTEM( MSG_SYSTEM_SHORTCUT_JUZZ );
+    }
+
+}
+
+
+// Procedure Index: 2
+void e726_042_02()
+{
+}
+

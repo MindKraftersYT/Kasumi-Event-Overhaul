@@ -1,0 +1,57 @@
+
+// 
+// FlowScript decompiled using Atlus Script Tools by TGE (2017-2021)
+// In the unfortunate case of any bugs, please report them back to me.
+// 
+
+
+// 
+// Imports
+// 
+
+import( "E422_001.msg" );
+
+// 
+// Procedure declarations
+// 
+
+// Procedure Index: 0
+void e422_001_00_init()
+{
+}
+
+
+// Procedure Index: 1
+void e422_001_01_rank_up()
+{
+    
+    if ( CMM_GET_LV( 9 ) == 8 )
+    {
+        CMM_RANKUP( 9, 9, 0 );
+        
+        if ( CMM_EXIST( 9 ) == 0 )
+        {
+            CMM_OPEN( 9 );
+        }
+
+        CMM_SET_LV( 9, 9 );
+    }
+
+}
+
+
+// Procedure Index: 2
+void e422_001_01_chk_rank()
+{
+    
+    if ( CMM_GET_LV( 9 ) == 8 )
+    {
+        EVT_SET_LOCAL_DATA( 47, 1 );
+    }
+    else 
+    {
+        EVT_SET_LOCAL_DATA( 47, 0 );
+    }
+
+}
+
