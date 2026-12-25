@@ -95,7 +95,7 @@
 [s][f 4 10 65535 0 0][vp 8 0 0 0 3 0]Well you are a celebrity now.[n][f 1 3 65535][w][e]
 
 [msg MSG_011_0_0 [Akechi]]
-[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][coop 9 10 9][vp 8 0 0 0 65535 0]I don't understand how, to be honest.[n][f 1 3 65535][w][e]
+[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][coop 9 15 9][vp 8 0 0 0 65535 0]I don't understand how, to be honest.[n][f 1 3 65535][w][e]
 [s][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]I'm sure she doesn't mean any harm,[n]but I don't want to cause any trouble[n]for the store...[n][f 1 3 65535][w][e]
 
 [msg MSG_014_0_0 [Male Passerby]]
@@ -150,7 +150,7 @@
 [s][bup 0 9 460 65535 0][vp 8 0 0 0 65535 0]......[n][f 1 3 65535][w][e]
 
 [msg MSG_030_0_0 [Akechi]]
-[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 2 0 8028 65535 0]...I can't believe you actually did that.[n][f 1 3 65535][w][e]
+[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 2 0 8028 65535 0][coop 9 15 9]...I can't believe you actually did that.[n][f 1 3 65535][w][e]
 [s][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]I suppose I'd better learn to watch[n]what I say around you.[n][f 1 3 65535][w][e]
 
 [msg MSG_031_5_0 [Kasumi]]
@@ -171,7 +171,7 @@
 [s][f 4 10 65535 0 0][vp 8 0 0 0 3 0]Kind of like what you do.[n][f 1 3 65535][w][e]
 
 [msg MSG_035_5_0 [Akechi]]
-[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][vp 8 2 0 8030 65535 0]Hmm. Well said. I always[n]enjoy our conversations.[n][f 1 3 65535][w][e]
+[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][vp 8 2 0 8030 65535 0][coop 9 15 9]Hmm. Well said. I always[n]enjoy our conversations.[n][f 1 3 65535][w][e]
 
 [msg MND_036_0_0]
 [s][vp 8 0 0 0 65535 0]I can sense Akechi's[n]gratitude towards me...[n][f 1 3 65535][w][e]

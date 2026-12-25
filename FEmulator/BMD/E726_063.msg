@@ -11,7 +11,7 @@
 
 
 [msg MSG_007_1_0 [Akechi]]
-[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][coop 9 10 9][vp 8 0 0 0 65535 0]Yes, I see why they call it a special[n]performance.[n][f 1 3 65535][w][e]
+[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][coop 9 15 9][vp 8 0 0 0 65535 0]Yes, I see why they call it a special[n]performance.[n][f 1 3 65535][w][e]
 
 
 
@@ -99,14 +99,14 @@
 
 
 [msg MSG_020_1_0 [Akechi]]
-[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][coop 9 5 9][vp 8 2 0 54418 65535 0]You really do things at your own pace,[n]don't you? I suppose that's one of our[n]differences.[n][f 1 3 65535][w][e]
+[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][coop 9 15 9][vp 8 2 0 54418 65535 0]You really do things at your own pace,[n]don't you? I suppose that's one of our[n]differences.[n][f 1 3 65535][w][e]
 [s][bup 0 9 0 65535 0][f 4 10 65535 0 0][f 4 24 0 4 0 59 5 100][vp 8 0 0 0 65535 0]But perhaps there's strength in not being[n]bothered by others' perceptions. In which[n]case... I'm a little envious.[n][f 1 3 65535][w][e]
 
 [msg MSG_029_1_0 [Akechi]]
-[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 2 0 8038 65535 0]Hmm... we still haven't finished[n]our drinks.[n][f 1 3 65535][w][e]
+[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 2 0 8038 65535 0][coop 9 15 9]Hmm... we still haven't finished[n]our drinks.[n][f 1 3 65535][w][e]
 
 [msg MSG_030_1_0 [Akechi]]
-[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][f 4 24 0 4 0 59 5 100][vp 8 0 0 0 65535 0]...Lets see who downs theirs faster.[n]First to finish wins.[n][f 1 3 65535][w][e]
+[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][f 4 24 0 4 0 59 5 100][vp 8 0 0 0 65535 0][coop 9 15 9]...Lets see who downs theirs faster.[n]First to finish wins.[n][f 1 3 65535][w][e]
 [s][f 4 10 65535 0 0][f 4 24 0 4 0 59 5 100][vp 8 0 0 0 65535 0]Are you ready?[n][f 1 3 65535][w][e]
 
 [msg MSG_031_1_0 [Akechi]]

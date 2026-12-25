@@ -8,7 +8,7 @@
 
 
 [msg MSG_002_0_0 [Akechi]]
-[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]Noted. It's just a jazz club. You get to hear[n]some great performers here.[n][f 1 3 65535][w][e]
+[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 65535 0][coop 9 15 9]Noted. It's just a jazz club. You get to hear[n]some great performers here.[n][f 1 3 65535][w][e]
 
 [msg MSG_003_5_0 [Kasumi]]
 [s][f 4 10 65535 0 0][vp 8 0 0 0 3 0]It's a bar? It's got a good atmosphere, but I'm underage.[n][f 1 3 65535][w][e]

@@ -49,7 +49,7 @@
 [s][f 4 10 65535 0 0][vp 8 0 0 0 3 0]You... wanted to be a hero?[n][f 1 3 65535][w][e]
 
 [msg MSG_017_0_0 [Akechi]]
-[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][coop 9 10 9][vp 8 2 0 8036 65535 0]I'm not totally certain, but thinking back,[n]I suppose I must have.[n][f 1 3 65535][w][e]
+[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][coop 9 15 9][vp 8 2 0 8036 65535 0]I'm not totally certain, but thinking back,[n]I suppose I must have.[n][f 1 3 65535][w][e]
 
 
 [msg MSG_020_0_0 [Akechi]]
@@ -71,11 +71,11 @@
 
 
 [msg MSG_022_0_0 [Akechi]]
-[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 2 0 54418 65535 0]Well, I had a feeling you'd say that.[n][f 1 3 65535][w][e]
+[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 2 0 54418 65535 0][coop 9 15 9]Well, I had a feeling you'd say that.[n][f 1 3 65535][w][e]
 [s][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]But if nobody else wants the justice[n]they fight for, isn't that just blind[n]self-righteousness?[n][f 1 3 65535][w][e]
 
 [msg MSG_023_0_0 [Akechi]]
-[s][bup 0 9 4 65535 0][f 4 10 65535 0 0][vp 8 2 0 54468 65535 0]That's a surprise. I didn't think you'd[n]say that.[n][f 1 3 65535][w][e]
+[s][bup 0 9 4 65535 0][f 4 10 65535 0 0][vp 8 2 0 54468 65535 0][coop 9 15 9]That's a surprise. I didn't think you'd[n]say that.[n][f 1 3 65535][w][e]
 [s][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]But I suppose that's fair. After all, if this[n]"justice" isn't something people want,[n]then it's just empty self-righteousness.[n][f 1 3 65535][w][e]
 
 
@@ -146,7 +146,7 @@
 [s][f 4 10 65535 0 0][vp 8 0 0 0 3 0]I'll... cooperate.[n][f 1 3 65535][w][e]
 
 [msg MSG_025_3_0 [Akechi]]
-[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 -1 0]Excellent.[n][f 1 3 65535][w][e]
+[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 -1 0][coop 9 15 9]Excellent.[n][f 1 3 65535][w][e]
 [s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 -1 0]I don't mean to hold you hostage or anything.[n]I just had to make certain you would listen to[n]reason.[n][f 1 3 65535][w][e]
 [s][f 4 10 65535 0 0][vp 8 0 0 0 -1 0]Let's just say I don't trust easily either, but know that[n]my beliefs align with that of the Phantom Thieves.[n][f 1 3 65535][w][e]
 

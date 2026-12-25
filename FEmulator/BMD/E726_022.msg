@@ -59,7 +59,7 @@
 
 
 [msg MSG_013_0_0 [Akechi]]
-[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][coop 9 5 9][vp 8 0 0 0 65535 0]Does that not sound like a good ruse? To infiltrate[n]your enemy's stronghold and conduct operations[n]from right under their noses?[n][f 1 3 65535][w][e]
+[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][coop 9 15 9][vp 8 0 0 0 65535 0]Does that not sound like a good ruse? To infiltrate[n]your enemy's stronghold and conduct operations[n]from right under their noses?[n][f 1 3 65535][w][e]
 
 [msg MSG_013_1_0 [Kasumi]]
 [s][f 4 10 65535 0 0][vp 8 0 0 0 3 0]Um... Well.[n][f 1 3 65535][w][e]
@@ -170,7 +170,7 @@
 
 
 [msg MSG_028_0_0 [Akechi]]
-[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][coop 9 5 9][vp 8 2 0 8107 65535 0]A fine idea. My job would be a bit more[n]exciting if I had a rival.[n][f 1 3 65535][w][e]
+[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][coop 9 15 9][vp 8 2 0 8107 65535 0]A fine idea. My job would be a bit more[n]exciting if I had a rival.[n][f 1 3 65535][w][e]
 
 [msg MSG_029_5_0 [Kasumi]]
 [s][f 4 10 65535 0 0][vp 8 0 0 0 3 0]H-huh? Rival?[n][f 1 3 65535][w][e]

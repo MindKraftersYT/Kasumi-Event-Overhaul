@@ -30,11 +30,11 @@
 [s][f 4 10 65535 0 0][vp 8 0 0 0 3 0]So, we're rivals?[n][f 1 3 65535][w][e]
 
 [msg MSG_008_0_0 [Akechi]]
-[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]Rivals... Yes, I'd be honored.[n][f 1 3 65535][w][e]
+[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 65535 0][coop 9 15 9]Rivals... Yes, I'd be honored.[n][f 1 3 65535][w][e]
 
 
 [msg MSG_008_5_0 [Akechi]]
-[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]*chuckle* You truly are intriguing.[n][f 1 3 65535][w][e]
+[s][bup 0 9 1 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 65535 0][coop 9 15 9]*chuckle* You truly are intriguing.[n][f 1 3 65535][w][e]
 [s][bup 0 9 0 65535 0][f 4 10 65535 0 0][f 4 24 0 4 6 59 5 100][f 4 24 0 4 2 5 5 100][vp 8 0 0 0 65535 0]I agree. I think a relationship of equals[n]suits us better than being co-conspirators,[n]anyway...[n][f 1 3 65535][w][e]
 [s][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]...No matter what else may change.[n][f 1 3 65535][w][e]
 
@@ -83,7 +83,7 @@
 
 
 [msg MSG_010_8_0 [Akechi]]
-[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 2 0 54448 65535 0]My... truth?[n][f 1 3 65535][w][e]
+[s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 2 0 54448 65535 0][coop 9 15 9]My... truth?[n][f 1 3 65535][w][e]
 [s][bup 0 9 1 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]Haha, I admit, I've never been asked that before.[n][f 1 3 65535][w][e]
 [s][bup 0 9 0 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]I desire justice. True justice. When the means[n]and the ends both can be justified.[n][f 1 3 65535][w][e]
 [s][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]I know saying it makes it sound like a pipe dream.[n]We simply can't always have it.[n][f 1 3 65535][w][e]
@@ -99,7 +99,7 @@
 [s][f 4 10 65535 0 0][vp 8 0 0 0 3 0]I'm sure your mother would be proud of you.[n][f 1 3 65535][w][e]
 
 [msg MSG_011_2_0 [Akechi]]
-[s][bup 0 9 3 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 65535 0].....[n][f 1 3 65535][w][e]
+[s][bup 0 9 3 65535 0][f 4 10 65535 0 0][vp 8 0 0 0 65535 0][coop 9 15 9].....[n][f 1 3 65535][w][e]
 [s][f 4 10 65535 0 0][vp 8 0 0 0 65535 0]...Thank you.[n][f 1 3 65535][w][e]
 
 [msg MND_011_3_0 [[fName]]]
